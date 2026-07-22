@@ -1,0 +1,9 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+psutil==5.9.5
+
+# Optional: keep only if you plan to use the inference client with image processing
+numpy==1.24.3
+opencv-python==4.8.1.78
+pyzmq==25.1.1
+msgpack==1.0.7
