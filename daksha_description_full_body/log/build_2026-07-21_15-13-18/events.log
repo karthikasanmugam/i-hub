@@ -1,0 +1,311 @@
+[0.000000] (-) TimerEvent: {}
+[0.205475] (daksha_description_full_body) JobQueued: {'identifier': 'daksha_description_full_body', 'dependencies': OrderedDict()}
+[0.263896] (-) TimerEvent: {}
+[0.277326] (daksha_description_full_body) JobStarted: {'identifier': 'daksha_description_full_body'}
+[0.371050] (-) TimerEvent: {}
+[0.499870] (-) TimerEvent: {}
+[0.604836] (-) TimerEvent: {}
+[0.726096] (-) TimerEvent: {}
+[0.841694] (-) TimerEvent: {}
+[0.961201] (-) TimerEvent: {}
+[1.097521] (-) TimerEvent: {}
+[1.235425] (-) TimerEvent: {}
+[1.342202] (-) TimerEvent: {}
+[1.458628] (-) TimerEvent: {}
+[1.565768] (-) TimerEvent: {}
+[1.690740] (-) TimerEvent: {}
+[1.804557] (-) TimerEvent: {}
+[1.953811] (-) TimerEvent: {}
+[2.071852] (-) TimerEvent: {}
+[2.186531] (-) TimerEvent: {}
+[2.297875] (-) TimerEvent: {}
+[2.410625] (-) TimerEvent: {}
+[2.613297] (-) TimerEvent: {}
+[2.727985] (-) TimerEvent: {}
+[2.835238] (-) TimerEvent: {}
+[2.938149] (-) TimerEvent: {}
+[3.051215] (-) TimerEvent: {}
+[3.156878] (-) TimerEvent: {}
+[3.304729] (-) TimerEvent: {}
+[3.421424] (-) TimerEvent: {}
+[3.527695] (-) TimerEvent: {}
+[3.641906] (-) TimerEvent: {}
+[3.948383] (-) TimerEvent: {}
+[4.069751] (-) TimerEvent: {}
+[4.175759] (-) TimerEvent: {}
+[4.279810] (-) TimerEvent: {}
+[4.426698] (-) TimerEvent: {}
+[4.573179] (-) TimerEvent: {}
+[4.746581] (-) TimerEvent: {}
+[4.853139] (-) TimerEvent: {}
+[4.971434] (-) TimerEvent: {}
+[5.083446] (-) TimerEvent: {}
+[5.215060] (-) TimerEvent: {}
+[5.322609] (-) TimerEvent: {}
+[5.428982] (-) TimerEvent: {}
+[5.531910] (-) TimerEvent: {}
+[5.655531] (-) TimerEvent: {}
+[5.772254] (-) TimerEvent: {}
+[5.880213] (-) TimerEvent: {}
+[5.989754] (-) TimerEvent: {}
+[6.157355] (-) TimerEvent: {}
+[6.312829] (-) TimerEvent: {}
+[6.415711] (-) TimerEvent: {}
+[6.623484] (-) TimerEvent: {}
+[6.870480] (-) TimerEvent: {}
+[7.022454] (-) TimerEvent: {}
+[7.162694] (-) TimerEvent: {}
+[7.269337] (-) TimerEvent: {}
+[7.393755] (-) TimerEvent: {}
+[7.584753] (-) TimerEvent: {}
+[7.696399] (-) TimerEvent: {}
+[7.801363] (-) TimerEvent: {}
+[7.902155] (-) TimerEvent: {}
+[8.007569] (-) TimerEvent: {}
+[8.113668] (-) TimerEvent: {}
+[8.214725] (-) TimerEvent: {}
+[8.317548] (-) TimerEvent: {}
+[8.419269] (-) TimerEvent: {}
+[8.552842] (-) TimerEvent: {}
+[8.655124] (-) TimerEvent: {}
+[8.760241] (-) TimerEvent: {}
+[8.893924] (-) TimerEvent: {}
+[9.005998] (-) TimerEvent: {}
+[9.145183] (-) TimerEvent: {}
+[9.292741] (-) TimerEvent: {}
+[9.430540] (-) TimerEvent: {}
+[9.623070] (-) TimerEvent: {}
+[9.731826] (-) TimerEvent: {}
+[9.834457] (-) TimerEvent: {}
+[9.937086] (-) TimerEvent: {}
+[10.051708] (-) TimerEvent: {}
+[10.155724] (-) TimerEvent: {}
+[10.265927] (-) TimerEvent: {}
+[10.367151] (-) TimerEvent: {}
+[10.468523] (-) TimerEvent: {}
+[10.583974] (-) TimerEvent: {}
+[10.735401] (-) TimerEvent: {}
+[10.841566] (-) TimerEvent: {}
+[10.961492] (-) TimerEvent: {}
+[11.074069] (-) TimerEvent: {}
+[11.231803] (-) TimerEvent: {}
+[11.431945] (-) TimerEvent: {}
+[11.540497] (-) TimerEvent: {}
+[11.727985] (-) TimerEvent: {}
+[11.850355] (-) TimerEvent: {}
+[11.995019] (-) TimerEvent: {}
+[12.147452] (-) TimerEvent: {}
+[12.280111] (-) TimerEvent: {}
+[12.405546] (-) TimerEvent: {}
+[12.514172] (-) TimerEvent: {}
+[12.619848] (-) TimerEvent: {}
+[12.728865] (-) TimerEvent: {}
+[12.834992] (-) TimerEvent: {}
+[12.994294] (-) TimerEvent: {}
+[13.121513] (-) TimerEvent: {}
+[13.239455] (-) TimerEvent: {}
+[13.383984] (-) TimerEvent: {}
+[13.492485] (-) TimerEvent: {}
+[13.617956] (-) TimerEvent: {}
+[13.726789] (-) TimerEvent: {}
+[13.866937] (-) TimerEvent: {}
+[14.028733] (-) TimerEvent: {}
+[14.182886] (-) TimerEvent: {}
+[14.318242] (-) TimerEvent: {}
+[14.434961] (-) TimerEvent: {}
+[14.561700] (-) TimerEvent: {}
+[14.669767] (-) TimerEvent: {}
+[14.814710] (-) TimerEvent: {}
+[14.948698] (-) TimerEvent: {}
+[15.083262] (-) TimerEvent: {}
+[15.286860] (-) TimerEvent: {}
+[15.388750] (-) TimerEvent: {}
+[15.518800] (-) TimerEvent: {}
+[15.742773] (-) TimerEvent: {}
+[15.890677] (-) TimerEvent: {}
+[16.107461] (-) TimerEvent: {}
+[16.221524] (-) TimerEvent: {}
+[16.353874] (-) TimerEvent: {}
+[16.492099] (-) TimerEvent: {}
+[16.607642] (-) TimerEvent: {}
+[16.719550] (-) TimerEvent: {}
+[16.831116] (-) TimerEvent: {}
+[16.944227] (-) TimerEvent: {}
+[17.061390] (-) TimerEvent: {}
+[17.225775] (-) TimerEvent: {}
+[17.408145] (-) TimerEvent: {}
+[17.510775] (-) TimerEvent: {}
+[17.677133] (-) TimerEvent: {}
+[17.786851] (-) TimerEvent: {}
+[17.897623] (-) TimerEvent: {}
+[18.024085] (-) TimerEvent: {}
+[18.135905] (-) TimerEvent: {}
+[18.267316] (-) TimerEvent: {}
+[18.368963] (-) TimerEvent: {}
+[18.471898] (-) TimerEvent: {}
+[18.580555] (-) TimerEvent: {}
+[18.708829] (-) TimerEvent: {}
+[18.817329] (-) TimerEvent: {}
+[18.922840] (-) TimerEvent: {}
+[19.051490] (-) TimerEvent: {}
+[19.158085] (-) TimerEvent: {}
+[19.273808] (-) TimerEvent: {}
+[19.391034] (-) TimerEvent: {}
+[19.549813] (-) TimerEvent: {}
+[19.703549] (-) TimerEvent: {}
+[19.831539] (-) TimerEvent: {}
+[19.945776] (-) TimerEvent: {}
+[20.056582] (-) TimerEvent: {}
+[20.160411] (-) TimerEvent: {}
+[20.320593] (-) TimerEvent: {}
+[20.442442] (-) TimerEvent: {}
+[20.581307] (-) TimerEvent: {}
+[20.742630] (-) TimerEvent: {}
+[20.908188] (-) TimerEvent: {}
+[21.061169] (-) TimerEvent: {}
+[21.189115] (-) TimerEvent: {}
+[21.389248] (-) TimerEvent: {}
+[21.499142] (-) TimerEvent: {}
+[21.609494] (-) TimerEvent: {}
+[21.738279] (-) TimerEvent: {}
+[21.851079] (-) TimerEvent: {}
+[22.006348] (-) TimerEvent: {}
+[22.215305] (-) TimerEvent: {}
+[22.340979] (-) TimerEvent: {}
+[22.554679] (-) TimerEvent: {}
+[22.696896] (-) TimerEvent: {}
+[22.859529] (-) TimerEvent: {}
+[22.972340] (-) TimerEvent: {}
+[23.085331] (-) TimerEvent: {}
+[23.186368] (-) TimerEvent: {}
+[23.309442] (-) TimerEvent: {}
+[23.432837] (-) TimerEvent: {}
+[23.490391] (daksha_description_full_body) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', 'build/daksha_description_full_body', 'build', '--build-base', '/home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build', 'install', '--record', '/home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/karthika/Desktop/ihub/daksha_description_full_body', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/karthika/Desktop/ihub', 'LANGUAGE': 'en_IN:en', 'USER': 'karthika', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-gb","osLocale":"en-in","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/antigravity/resources/app/out/nls.messages.json","locale":"en-gb","availableLanguages":{}}', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/karthika/damiao_hardware_interface/install/hw_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/karthika', 'CHROME_DESKTOP': 'antigravity.desktop', 'OLDPWD': '/home/karthika/Desktop/ihub/daksha_description_full_body', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/karthika/.nvm/versions/node/v20.20.2/bin', 'NVM_INC': '/home/karthika/.nvm/versions/node/v20.20.2/include/node', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-ceed371c-1.10-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'MANAGERPID': '896', 'SYSTEMD_EXEC_PID': '1092', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2136', 'NVM_DIR': '/home/karthika/.nvm', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/karthika/damiao_hardware_interface/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'karthika', 'JOURNAL_STREAM': '8:7815', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'karthika', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'ANTIGRAVITY_EDITOR_APP_ROOT': '/usr/share/antigravity/resources/app', 'PATH': '/home/karthika/.nvm/versions/node/v20.20.2/bin:/opt/ros/humble/bin:/home/karthika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/ROS2:@/tmp/.ICE-unix/1038,unix/ROS2:/tmp/.ICE-unix/1038', 'INVOCATION_ID': 'c41bd7c064aa4485a183eab352cc6add', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'RMW_IMPLEMENTATION': 'rmw_fastrtps_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.GULBS3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '10', 'AMENT_PREFIX_PATH': '/home/karthika/damiao_hardware_interface/install/robot_desctiption:/home/karthika/damiao_hardware_interface/install/hw_interface:/opt/ros/humble', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:396b4160-e604-4017-a596-d9b37c3a0cf5', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'ANTIGRAVITY_TRAJECTORY_ID': '95479dac-61e3-4290-b1f6-33926e89e73d', 'PWD': '/home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body', 'VSCODE_CLI': '1', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/karthika/.config/Antigravity/CachedData/15487b3041e65228cae24980a3f796c905ef582c', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages:/home/karthika/damiao_hardware_interface/build/robot_desctiption:/home/karthika/damiao_hardware_interface/install/robot_desctiption/lib/python3.10/site-packages:/home/karthika/damiao_hardware_interface/install/hw_interface/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'CMAKE_PREFIX_PATH': '/home/karthika/damiao_hardware_interface/install/hw_interface', 'VSCODE_PID': '2447'}, 'shell': False}
+[23.551917] (-) TimerEvent: {}
+[23.669210] (-) TimerEvent: {}
+[23.850886] (-) TimerEvent: {}
+[23.952598] (-) TimerEvent: {}
+[24.066904] (-) TimerEvent: {}
+[24.223108] (-) TimerEvent: {}
+[24.332308] (-) TimerEvent: {}
+[24.497289] (-) TimerEvent: {}
+[24.603391] (-) TimerEvent: {}
+[24.752681] (-) TimerEvent: {}
+[24.862881] (-) TimerEvent: {}
+[24.971514] (-) TimerEvent: {}
+[25.102967] (-) TimerEvent: {}
+[25.272991] (-) TimerEvent: {}
+[25.375201] (-) TimerEvent: {}
+[25.493007] (-) TimerEvent: {}
+[25.610151] (-) TimerEvent: {}
+[25.726205] (-) TimerEvent: {}
+[25.828374] (-) TimerEvent: {}
+[25.940601] (-) TimerEvent: {}
+[26.048755] (-) TimerEvent: {}
+[26.187471] (-) TimerEvent: {}
+[26.297541] (-) TimerEvent: {}
+[26.429815] (-) TimerEvent: {}
+[26.585241] (-) TimerEvent: {}
+[26.721611] (-) TimerEvent: {}
+[26.830512] (-) TimerEvent: {}
+[26.939121] (-) TimerEvent: {}
+[27.050554] (-) TimerEvent: {}
+[27.163823] (-) TimerEvent: {}
+[27.284776] (-) TimerEvent: {}
+[27.404923] (-) TimerEvent: {}
+[27.528884] (-) TimerEvent: {}
+[27.673416] (-) TimerEvent: {}
+[27.791119] (-) TimerEvent: {}
+[27.895429] (-) TimerEvent: {}
+[27.999624] (-) TimerEvent: {}
+[28.108737] (-) TimerEvent: {}
+[28.217337] (-) TimerEvent: {}
+[28.328649] (-) TimerEvent: {}
+[28.465102] (-) TimerEvent: {}
+[28.595103] (-) TimerEvent: {}
+[28.709127] (-) TimerEvent: {}
+[28.827012] (-) TimerEvent: {}
+[28.969162] (-) TimerEvent: {}
+[29.032988] (daksha_description_full_body) StdoutLine: {'line': b'running egg_info\n'}
+[29.055887] (daksha_description_full_body) StdoutLine: {'line': b'creating build/daksha_description_full_body/daksha_description_full_body.egg-info\n'}
+[29.056114] (daksha_description_full_body) StdoutLine: {'line': b'writing build/daksha_description_full_body/daksha_description_full_body.egg-info/PKG-INFO\n'}
+[29.073855] (-) TimerEvent: {}
+[29.132299] (daksha_description_full_body) StdoutLine: {'line': b'writing dependency_links to build/daksha_description_full_body/daksha_description_full_body.egg-info/dependency_links.txt\n'}
+[29.133256] (daksha_description_full_body) StdoutLine: {'line': b'writing entry points to build/daksha_description_full_body/daksha_description_full_body.egg-info/entry_points.txt\n'}
+[29.133381] (daksha_description_full_body) StdoutLine: {'line': b'writing requirements to build/daksha_description_full_body/daksha_description_full_body.egg-info/requires.txt\n'}
+[29.135297] (daksha_description_full_body) StdoutLine: {'line': b'writing top-level names to build/daksha_description_full_body/daksha_description_full_body.egg-info/top_level.txt\n'}
+[29.135487] (daksha_description_full_body) StdoutLine: {'line': b"writing manifest file 'build/daksha_description_full_body/daksha_description_full_body.egg-info/SOURCES.txt'\n"}
+[29.185884] (daksha_description_full_body) StdoutLine: {'line': b"reading manifest file 'build/daksha_description_full_body/daksha_description_full_body.egg-info/SOURCES.txt'\n"}
+[29.230055] (-) TimerEvent: {}
+[29.250434] (daksha_description_full_body) StdoutLine: {'line': b"writing manifest file 'build/daksha_description_full_body/daksha_description_full_body.egg-info/SOURCES.txt'\n"}
+[29.250669] (daksha_description_full_body) StdoutLine: {'line': b'running build\n'}
+[29.250755] (daksha_description_full_body) StdoutLine: {'line': b'running build_py\n'}
+[29.250823] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build\n'}
+[29.250896] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build/lib\n'}
+[29.250962] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build/lib/daksha_description_full_body\n'}
+[29.255820] (daksha_description_full_body) StdoutLine: {'line': b'copying daksha_description_full_body/__init__.py -> /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build/lib/daksha_description_full_body\n'}
+[29.255915] (daksha_description_full_body) StdoutLine: {'line': b'running install\n'}
+[29.255982] (daksha_description_full_body) StdoutLine: {'line': b'running install_lib\n'}
+[29.284488] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages/daksha_description_full_body\n'}
+[29.319236] (daksha_description_full_body) StdoutLine: {'line': b'copying /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build/lib/daksha_description_full_body/__init__.py -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages/daksha_description_full_body\n'}
+[29.320446] (daksha_description_full_body) StdoutLine: {'line': b'byte-compiling /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages/daksha_description_full_body/__init__.py to __init__.cpython-310.pyc\n'}
+[29.321203] (daksha_description_full_body) StdoutLine: {'line': b'running install_data\n'}
+[29.321292] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/ament_index\n'}
+[29.321409] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/ament_index/resource_index\n'}
+[29.323769] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/ament_index/resource_index/packages\n'}
+[29.323929] (daksha_description_full_body) StdoutLine: {'line': b'copying resource/daksha_description_full_body -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/ament_index/resource_index/packages\n'}
+[29.324006] (daksha_description_full_body) StdoutLine: {'line': b'copying package.xml -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body\n'}
+[29.324095] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/launch\n'}
+[29.326494] (daksha_description_full_body) StdoutLine: {'line': b'copying launch/display.launch.py -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/launch\n'}
+[29.326580] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/urdf\n'}
+[29.326646] (daksha_description_full_body) StdoutLine: {'line': b'copying urdf/hw.xacro -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/urdf\n'}
+[29.326708] (daksha_description_full_body) StdoutLine: {'line': b'copying urdf/robot.urdf -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/urdf\n'}
+[29.326768] (daksha_description_full_body) StdoutLine: {'line': b'copying urdf/joints.xacro -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/urdf\n'}
+[29.326830] (daksha_description_full_body) StdoutLine: {'line': b'copying urdf/robot.xacro -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/urdf\n'}
+[29.326917] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.326976] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_link_1.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.327034] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/wheel_base.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.335145] (-) TimerEvent: {}
+[29.346256] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/base_link.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.386447] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_link_3.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.436650] (-) TimerEvent: {}
+[29.440712] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_link_7.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.457930] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_right_finger.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.510839] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_gripper_mount.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.554984] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_link_1.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.555226] (-) TimerEvent: {}
+[29.572285] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_link_6.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.572532] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_left_finger.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.572621] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_left_finger_.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.582772] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_link_4.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.777907] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_link_5.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.778150] (-) TimerEvent: {}
+[29.781330] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_link_2.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.781516] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_link_5.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.781607] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_gripper_mount.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.781679] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_link_8.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.781738] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_link_6.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.781795] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_link_4.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.781850] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_link_2.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.781907] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/left_link_3.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.781964] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_link_8.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.782019] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_link_7.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.782086] (daksha_description_full_body) StdoutLine: {'line': b'copying meshes/right_right_finger.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes\n'}
+[29.803302] (daksha_description_full_body) StdoutLine: {'line': b'creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/config\n'}
+[29.803431] (daksha_description_full_body) StdoutLine: {'line': b'copying config/display.rviz -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/config\n'}
+[29.803502] (daksha_description_full_body) StdoutLine: {'line': b'running install_egg_info\n'}
+[29.862044] (daksha_description_full_body) StdoutLine: {'line': b'Copying build/daksha_description_full_body/daksha_description_full_body.egg-info to /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages/daksha_description_full_body-0.0.0-py3.10.egg-info\n'}
+[29.873825] (daksha_description_full_body) StdoutLine: {'line': b'running install_scripts\n'}
+[29.880339] (-) TimerEvent: {}
+[30.006785] (-) TimerEvent: {}
+[30.115125] (-) TimerEvent: {}
+[30.205358] (daksha_description_full_body) StdoutLine: {'line': b"writing list of installed files to '/home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/install.log'\n"}
+[30.222882] (-) TimerEvent: {}
+[30.353033] (-) TimerEvent: {}
+[30.456002] (-) TimerEvent: {}
+[30.561512] (-) TimerEvent: {}
+[30.680932] (daksha_description_full_body) CommandEnded: {'returncode': 0}
+[30.682650] (-) TimerEvent: {}
+[30.786247] (-) TimerEvent: {}
+[30.816823] (daksha_description_full_body) JobEnded: {'identifier': 'daksha_description_full_body', 'rc': 0}
+[30.938617] (-) EventReactorShutdown: {}

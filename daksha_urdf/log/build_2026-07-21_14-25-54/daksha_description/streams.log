@@ -1,0 +1,44 @@
+[0.679s] Invoking command in '/home/karthika/Desktop/ihub/daksha_urdf/src': PYTHONPATH=/home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/daksha_description build --build-base /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/build install --record /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/install.log --single-version-externally-managed install_data
+[0.852s] running egg_info
+[0.853s] writing ../build/daksha_description/daksha_description.egg-info/PKG-INFO
+[0.855s] writing dependency_links to ../build/daksha_description/daksha_description.egg-info/dependency_links.txt
+[0.855s] writing entry points to ../build/daksha_description/daksha_description.egg-info/entry_points.txt
+[0.855s] writing requirements to ../build/daksha_description/daksha_description.egg-info/requires.txt
+[0.856s] writing top-level names to ../build/daksha_description/daksha_description.egg-info/top_level.txt
+[0.857s] reading manifest file '../build/daksha_description/daksha_description.egg-info/SOURCES.txt'
+[0.859s] writing manifest file '../build/daksha_description/daksha_description.egg-info/SOURCES.txt'
+[0.859s] running build
+[0.859s] running build_py
+[0.859s] running install
+[0.860s] running install_lib
+[0.861s] running install_data
+[0.862s] copying meshes/base_link.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[0.943s] copying meshes/left_gripper_mount_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[0.944s] copying meshes/right_link_3_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[0.956s] copying meshes/right_gripper_mount_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[0.958s] copying meshes/left_right_finger_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[0.961s] copying meshes/right_link_1_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[0.967s] copying meshes/left_link_4_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[0.987s] copying meshes/right_link_4_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.011s] copying meshes/right_right_finger_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.015s] copying meshes/left_link_1_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.022s] copying meshes/right_link_7_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.073s] copying meshes/left_link_2_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.077s] copying meshes/left_link_3_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.082s] copying meshes/left_left_finger__1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.087s] copying meshes/left_link_5_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.149s] copying meshes/wheel_base_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.266s] copying meshes/left_link_6_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.296s] copying meshes/left_link_8_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.306s] copying meshes/right_link_2_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.306s] copying meshes/right_link_8_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.320s] copying meshes/left_link_7_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.320s] copying meshes/right_link_6_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.326s] copying meshes/right_left_finger_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.326s] copying meshes/right_link_5_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+[1.331s] running install_egg_info
+[1.332s] removing '/home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages/daksha_description-0.0.0-py3.10.egg-info' (and everything under it)
+[1.334s] Copying ../build/daksha_description/daksha_description.egg-info to /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages/daksha_description-0.0.0-py3.10.egg-info
+[1.335s] running install_scripts
+[1.351s] writing list of installed files to '/home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/install.log'
+[1.373s] Invoked command in '/home/karthika/Desktop/ihub/daksha_urdf/src' returned '0': PYTHONPATH=/home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/daksha_description build --build-base /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/build install --record /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/install.log --single-version-externally-managed install_data

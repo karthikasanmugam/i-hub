@@ -1,0 +1,67 @@
+[23.221s] Invoking command in '/home/karthika/Desktop/ihub/daksha_description_full_body': PYTHONPATH=/home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/daksha_description_full_body build --build-base /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build install --record /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/install.log --single-version-externally-managed install_data
+[28.756s] running egg_info
+[28.779s] creating build/daksha_description_full_body/daksha_description_full_body.egg-info
+[28.779s] writing build/daksha_description_full_body/daksha_description_full_body.egg-info/PKG-INFO
+[28.856s] writing dependency_links to build/daksha_description_full_body/daksha_description_full_body.egg-info/dependency_links.txt
+[28.856s] writing entry points to build/daksha_description_full_body/daksha_description_full_body.egg-info/entry_points.txt
+[28.856s] writing requirements to build/daksha_description_full_body/daksha_description_full_body.egg-info/requires.txt
+[28.858s] writing top-level names to build/daksha_description_full_body/daksha_description_full_body.egg-info/top_level.txt
+[28.858s] writing manifest file 'build/daksha_description_full_body/daksha_description_full_body.egg-info/SOURCES.txt'
+[28.909s] reading manifest file 'build/daksha_description_full_body/daksha_description_full_body.egg-info/SOURCES.txt'
+[28.973s] writing manifest file 'build/daksha_description_full_body/daksha_description_full_body.egg-info/SOURCES.txt'
+[28.973s] running build
+[28.973s] running build_py
+[28.974s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build
+[28.974s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build/lib
+[28.978s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build/lib/daksha_description_full_body
+[28.979s] copying daksha_description_full_body/__init__.py -> /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build/lib/daksha_description_full_body
+[28.979s] running install
+[28.979s] running install_lib
+[29.007s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages/daksha_description_full_body
+[29.043s] copying /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build/lib/daksha_description_full_body/__init__.py -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages/daksha_description_full_body
+[29.044s] byte-compiling /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages/daksha_description_full_body/__init__.py to __init__.cpython-310.pyc
+[29.044s] running install_data
+[29.044s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/ament_index
+[29.044s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/ament_index/resource_index
+[29.047s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/ament_index/resource_index/packages
+[29.047s] copying resource/daksha_description_full_body -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/ament_index/resource_index/packages
+[29.047s] copying package.xml -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body
+[29.049s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/launch
+[29.049s] copying launch/display.launch.py -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/launch
+[29.049s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/urdf
+[29.049s] copying urdf/hw.xacro -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/urdf
+[29.049s] copying urdf/robot.urdf -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/urdf
+[29.049s] copying urdf/joints.xacro -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/urdf
+[29.050s] copying urdf/robot.xacro -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/urdf
+[29.050s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.050s] copying meshes/left_link_1.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.050s] copying meshes/wheel_base.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.069s] copying meshes/base_link.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.109s] copying meshes/right_link_3.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.163s] copying meshes/left_link_7.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.181s] copying meshes/left_right_finger.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.234s] copying meshes/left_gripper_mount.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.278s] copying meshes/right_link_1.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.295s] copying meshes/right_link_6.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.295s] copying meshes/right_left_finger.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.300s] copying meshes/left_left_finger_.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.306s] copying meshes/left_link_4.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.501s] copying meshes/left_link_5.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.504s] copying meshes/left_link_2.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.504s] copying meshes/right_link_5.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.504s] copying meshes/right_gripper_mount.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.504s] copying meshes/left_link_8.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.504s] copying meshes/left_link_6.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.504s] copying meshes/right_link_4.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.505s] copying meshes/right_link_2.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.505s] copying meshes/left_link_3.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.505s] copying meshes/right_link_8.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.505s] copying meshes/right_link_7.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.526s] copying meshes/right_right_finger.stl -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/meshes
+[29.526s] creating /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/config
+[29.526s] copying config/display.rviz -> /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/share/daksha_description_full_body/config
+[29.526s] running install_egg_info
+[29.592s] Copying build/daksha_description_full_body/daksha_description_full_body.egg-info to /home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages/daksha_description_full_body-0.0.0-py3.10.egg-info
+[29.597s] running install_scripts
+[29.928s] writing list of installed files to '/home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/install.log'
+[30.405s] Invoked command in '/home/karthika/Desktop/ihub/daksha_description_full_body' returned '0': PYTHONPATH=/home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthika/Desktop/ihub/daksha_description_full_body/install/daksha_description_full_body/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/daksha_description_full_body build --build-base /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/build install --record /home/karthika/Desktop/ihub/daksha_description_full_body/build/daksha_description_full_body/install.log --single-version-externally-managed install_data

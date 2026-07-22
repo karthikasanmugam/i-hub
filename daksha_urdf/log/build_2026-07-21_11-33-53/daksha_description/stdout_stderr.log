@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing daksha_description.egg-info/PKG-INFO
+writing dependency_links to daksha_description.egg-info/dependency_links.txt
+writing entry points to daksha_description.egg-info/entry_points.txt
+writing requirements to daksha_description.egg-info/requires.txt
+writing top-level names to daksha_description.egg-info/top_level.txt
+reading manifest file 'daksha_description.egg-info/SOURCES.txt'
+writing manifest file 'daksha_description.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages/daksha-description.egg-link (link to .)
+
+Installed /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description
+running symlink_data
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/launch/launch_robot.launch.py -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/launch

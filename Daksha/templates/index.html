@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>iHub Robotics — Daksha Robot Dashboard</title>
+  <meta name="description" content="iHub Robotics Daksha bimanual robot URDF visualizer, telemetry dashboard, and ROS 2 launch controller."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/static/css/style.css"/>
+  <style>
+    @keyframes pulseGlow {
+      0% { box-shadow: 0 0 5px #6EE7F7, inset 0 0 2px #6EE7F7; color: #fff; }
+      50% { box-shadow: 0 0 15px #6EE7F7, inset 0 0 8px #6EE7F7; color: #6EE7F7; }
+      100% { box-shadow: 0 0 5px #6EE7F7, inset 0 0 2px #6EE7F7; color: #fff; }
+    }
+    .pulse-anim {
+      animation: pulseGlow 1.5s infinite;
+      border-color: #6EE7F7 !important;
+    }
+    .device-grid-mini {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════ HEADER -->
+<header class="header" id="app-header">
+  <div class="header-left">
+    <div class="logo-badge" style="background: white; border: none; padding: 4px 10px; width: auto; height: auto; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+      <img src="/static/images/ihub_logo.png" alt="iHub Robotics Logo" style="height: 28px; width: auto; object-fit: contain; display: block;" />
+    </div>
+    <div class="brand-text">
+      <span class="brand-robot">DAKSHA <span class="version-tag">v10.2</span></span>
+    </div>
+  </div>
+
+  <nav class="header-nav">
+    <button class="nav-btn active" id="nav-viewer" onclick="switchView('viewer')">
+      <span class="nav-icon">⬡</span> 3D Viewer
+    </button>
+    <button class="nav-btn" id="nav-joints" onclick="switchView('joints')">
+      <span class="nav-icon">⚙</span> Joints
+    </button>
+    <button class="nav-btn" id="nav-log" onclick="switchView('log')">
+      <span class="nav-icon">◈</span> Console
+    </button>
+  </nav>
+
+  <div class="header-right">
+    <button class="nav-btn" id="theme-toggle" onclick="toggleTheme()" title="Toggle Day/Night" style="padding: 8px;">
+      <span class="nav-icon" id="theme-icon">☀</span>
+    </button>
+    <div class="status-pill" id="ros-status-pill">
+      <span class="pulse-dot" id="ros-dot"></span>
+      <span id="ros-status-text">ROS Offline</span>
+    </div>
+    <button class="launch-btn" id="launch-btn" onclick="toggleLaunch()" style="display: none;">
+      <span id="launch-icon">▶</span>
+      <span id="launch-label">Launch Robot</span>
+    </button>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════════════════════ MAIN -->
+<main class="workspace">
+
+  <!-- ─── LEFT SIDEBAR ─── -->
+  <aside class="sidebar sidebar-left glass" id="left-sidebar">
+    <section class="sidebar-section">
+      <h3 class="section-title">Robot Info</h3>
+      <ul class="info-list" id="robot-info-list">
+        <li><span class="info-key">Name</span><span class="info-val" id="ri-name">Daksha</span></li>
+        <li><span class="info-key">Version</span><span class="info-val" id="ri-version">v10.2</span></li>
+        <li><span class="info-key">Arms</span><span class="info-val" id="ri-arms">Bimanual</span></li>
+        <li><span class="info-key">DOF/arm</span><span class="info-val" id="ri-dof">8</span></li>
+        <li><span class="info-key">EE Type</span><span class="info-val" id="ri-ee">daksha_hand</span></li>
+        <li><span class="info-key">Body</span><span class="info-val" id="ri-body">v10.2</span></li>
+      </ul>
+    </section>
+
+    <section class="sidebar-section" style="display: none;">
+      <h3 class="section-title">URDF File</h3>
+      <select class="glass-select" id="urdf-selector" onchange="loadURDF(this.value)">
+        <option value="daksha_v10_2.urdf">daksha_v10_2.urdf</option>
+        <option value="daksha_v10_2_orbec_generated.urdf">daksha_v10_2_orbec_generated.urdf</option>
+        <option value="dual_arm.urdf">dual_arm.urdf</option>
+      </select>
+      <div class="urdf-meta" id="urdf-meta">Loading URDF…</div>
+    </section>
+
+    <section class="sidebar-section" id="topic-section" style="display: none;">
+      <h3 class="section-title">Active Topics</h3>
+      <div class="topic-list" id="topic-list">
+        <span class="muted">Fetching…</span>
+      </div>
+      <button class="ghost-btn" onclick="fetchTopics()" style="margin-top:8px">⟳ Refresh</button>
+    </section>
+
+    <section class="sidebar-section">
+      <h3 class="section-title">Telemetry</h3>
+      <div class="tele-grid">
+        <div class="tele-card">
+          <div class="tele-icon">⚡</div>
+          <div class="tele-val" id="t-battery">--</div>
+          <div class="tele-label">Battery %</div>
+        </div>
+        <div class="tele-card">
+          <div class="tele-icon">🌡</div>
+          <div class="tele-val" id="t-temp-l">--</div>
+          <div class="tele-label">Temp L °C</div>
+        </div>
+        <div class="tele-card">
+          <div class="tele-icon">🌡</div>
+          <div class="tele-val" id="t-temp-r">--</div>
+          <div class="tele-label">Temp R °C</div>
+        </div>
+        <div class="tele-card" style="display: none;">
+          <div class="tele-icon">📡</div>
+          <div class="tele-val" id="t-topics">0</div>
+          <div class="tele-label">Topics</div>
+        </div>
+        <div class="tele-card">
+          <div class="tele-icon">🔄</div>
+          <div class="tele-val" id="t-fps">--</div>
+          <div class="tele-label">Render FPS</div>
+        </div>
+      </div>
+    </section>
+  </aside>
+
+  <!-- ─── CENTER: 3D VIEWER / JOINTS / LOG ─── -->
+  <section class="center-panel">
+
+    <!-- 3D Viewer View -->
+    <div class="view-pane active" id="view-viewer">
+      <div class="viewer-toolbar glass-toolbar">
+        <div class="toolbar-group">
+          <button class="tool-btn" onclick="viewer.resetCamera()" title="Reset Camera">⊙ Reset</button>
+          <button class="tool-btn" onclick="viewer.toggleGrid()" title="Toggle Grid">⊞ Grid</button>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">Joints: <b id="joint-count">0</b></span>
+          <span class="toolbar-label">Links: <b id="link-count">0</b></span>
+        </div>
+        <div class="toolbar-group">
+          <button class="tool-btn active" id="btn-visual" onclick="viewer.setMode('visual')">Visual</button>
+          <button class="tool-btn" id="btn-collision" onclick="viewer.setMode('collision')">Collision</button>
+        </div>
+      </div>
+
+      <div id="urdf-viewer-container">
+        <canvas id="robot-canvas"></canvas>
+        <div class="viewer-overlay" id="viewer-overlay">
+          <div class="overlay-spinner"></div>
+          <div class="overlay-text" id="overlay-text">Loading URDF…</div>
+        </div>
+      </div>
+
+      <div class="viewer-hint glass-toolbar">
+        <span>🖱 Left drag — Orbit &nbsp;|&nbsp; Right drag — Pan &nbsp;|&nbsp; Scroll — Zoom</span>
+      </div>
+    </div>
+
+    <!-- Joints View -->
+    <div class="view-pane" id="view-joints">
+      <div class="joints-header glass-toolbar">
+        <h2>Joint Control</h2>
+        <button class="ghost-btn" onclick="resetAllJoints()">⟳ Reset All</button>
+      </div>
+      <div class="joints-grid" id="joints-grid">
+        <!-- populated by JS -->
+      </div>
+    </div>
+
+    <!-- Console View -->
+    <div class="view-pane" id="view-log">
+      <div class="log-header glass-toolbar">
+        <h2>ROS 2 Launch Console</h2>
+        <div>
+          <button class="ghost-btn" onclick="clearLog()">✕ Clear</button>
+          <button class="ghost-btn" onclick="fetchLog()">⟳ Refresh</button>
+        </div>
+      </div>
+      <div class="log-body" id="log-body">
+        <span class="muted">Launch the robot to see output…</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ─── RIGHT SIDEBAR ─── -->
+  <aside class="sidebar sidebar-right glass" id="right-sidebar">
+
+    <section class="sidebar-section">
+      <h3 class="section-title">Quick Access</h3>
+      <div class="device-grid" style="grid-template-columns: 1fr 1fr;">
+        <button class="device-card" id="btn-camera" onclick="openDevice('camera')">
+          <div class="device-icon">📷</div>
+          <div class="device-name">Camera</div>
+          <div class="device-status" id="cam-status">Offline</div>
+        </button>
+        <button class="device-card" id="btn-vla" onclick="openDevice('vla')">
+          <div class="device-icon">🤖</div>
+          <div class="device-name">VLA</div>
+          <div class="device-status" id="vla-status">Offline</div>
+        </button>
+      </div>
+    </section>
+
+    <section class="sidebar-section" style="display: none;">
+      <h3 class="section-title">Launch Config</h3>
+      <div class="config-form">
+        <label class="config-label">Arm Type
+          <select class="glass-select" id="cfg-arm">
+            <option value="v10.2" selected>v10.2</option>
+            <option value="v10">v10</option>
+          </select>
+        </label>
+        <label class="config-label">EE Type
+          <select class="glass-select" id="cfg-ee">
+            <option value="daksha_hand" selected>daksha_hand</option>
+            <option value="none">none</option>
+          </select>
+        </label>
+        <label class="config-label">Body Type
+          <select class="glass-select" id="cfg-body">
+            <option value="v10.2" selected>v10.2</option>
+            <option value="v10">v10</option>
+          </select>
+        </label>
+        <label class="config-label toggle-label">Bimanual
+          <input type="checkbox" id="cfg-bimanual" checked class="toggle-cb"/>
+          <span class="toggle-switch"></span>
+        </label>
+      </div>
+      <div class="launch-cmd glass-code" id="launch-cmd-preview">
+        ros2 launch daksha_description display_daksha.launch.py …
+      </div>
+    </section>
+
+    <section class="sidebar-section">
+      <h3 class="section-title">Motor Status</h3>
+      <div id="motor-status-list">
+        <div class="motor-row">
+          <span class="motor-name">Left Arm</span>
+          <span class="motor-badge" id="left-motor-status">–</span>
+        </div>
+        <div class="motor-row">
+          <span class="motor-name">Right Arm</span>
+          <span class="motor-badge" id="right-motor-status">–</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="sidebar-section" style="display: none;">
+      <h3 class="section-title">Launch Command</h3>
+      <div class="glass-code" style="font-size:10px; line-height:1.5; word-break:break-all;">
+        source /opt/ros/humble/setup.bash<br/>
+        source ~/Documents/daksha_ws/install/setup.bash<br/>
+        ros2 launch daksha_description display_daksha.launch.py arm_type:=v10.2 ee_type:=daksha_hand body_type:=v10.2 bimanual:=true rviz:=false
+      </div>
+    </section>
+
+  </aside>
+</main>
+
+<!-- ══════════════════════════════════════════════════════ TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- ══════════════════════════════════════════════════════ SCRIPTS -->
+<!-- Three.js r128 -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<!-- Orbit Controls -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<!-- Collada Loader -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/ColladaLoader.js"></script>
+<!-- STL Loader -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js"></script>
+
+<script src="/static/js/urdf_viewer.js"></script>
+<script src="/static/js/main.js"></script>
+
+</body>
+</html>

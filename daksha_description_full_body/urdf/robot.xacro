@@ -1,0 +1,539 @@
+<?xml version="1.0"?>
+<robot name="daksha" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find daksha_description_full_body)/urdf/joints.xacro"/>
+<xacro:include filename="$(find daksha_description_full_body)/urdf/hw.xacro"/>
+
+<material name="silver">
+  <color rgba="0.700 0.700 0.700 1.000"/>
+</material>
+
+
+
+<link name="world"/>
+
+<link name="base_link">
+  <inertial>
+    <origin xyz="0.0015901950206305587 -0.001839815699437876 0.5709596244282963" rpy="0 0 0"/>
+    <mass value="78.84447807670301"/>
+    <inertia ixx="14.536809" iyy="14.09682" izz="1.893683" ixy="-0.000347" iyz="-0.024237" ixz="-0.226967"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+
+
+<link name="wheel_base">
+  <inertial>
+    <origin xyz="-0.1353399816829342 0.12353261170349808 -0.14465125224769124" rpy="0 0 0"/>
+    <mass value="95.80525659860916"/>
+    <inertia ixx="1.975169" iyy="2.038431" izz="3.538336" ixy="-0.004672" iyz="0.000713" ixz="-0.004954"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.131791 0.124714 -0.002244" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/wheel_base.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.131791 0.124714 -0.002244" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/wheel_base.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+
+<link name="right_link_1">
+  <inertial>
+    <origin xyz="-0.0011167754835409993 -0.030104610424300376 -0.00011397080567743245" rpy="0 0 0"/>
+    <mass value="3.6138998098189203"/>
+    <inertia ixx="0.003729" iyy="0.004634" izz="0.00328" ixy="-0.000132" iyz="-1.3e-05" ixz="5e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.021703 0.13065 -1.057919" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.021703 0.13065 -1.057919" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+
+
+<!--RIGHT_ARM -->
+
+<link name="right_link_2">
+  <inertial>
+    <origin xyz="-0.000860926113780431 -0.05637294419788913 3.630072094029657e-07" rpy="0 0 0"/>
+    <mass value="3.2728304018221643"/>
+    <inertia ixx="0.004004" iyy="0.002553" izz="0.003063" ixy="3.1e-05" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.023328 0.19235 -1.057919" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.023328 0.19235 -1.057919" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_link_3">
+  <inertial>
+    <origin xyz="-0.02479483483041098 0.00012782220015222778 -0.02010072905526994" rpy="0 0 0"/>
+    <mass value="1.1242137126463747"/>
+    <inertia ixx="0.002021" iyy="0.002806" izz="0.002223" ixy="9e-06" iyz="4e-06" ixz="2.4e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.006772 0.25235 -1.057919" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.006772 0.25235 -1.057919" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_link_4">
+  <inertial>
+    <origin xyz="-0.000786448311698669 -0.0005018198472045987 -0.08948513354177978" rpy="0 0 0"/>
+    <mass value="3.567390851406937"/>
+    <inertia ixx="0.015" iyy="0.014717" izz="0.003338" ixy="-5e-06" iyz="-8.5e-05" ixz="-1e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.023328 0.25235 -0.991669" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_4.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.023328 0.25235 -0.991669" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_4.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_link_5">
+  <inertial>
+    <origin xyz="-0.000211537531 0.042133240751 -0.073029" rpy="0 0 0"/>
+    <mass value="1.5115603998859786"/>
+    <inertia ixx="0.001676" iyy="0.001509" izz="0.001342" ixy="0.0" iyz="2.5e-05" ixz="2e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.023951582 0.294969208 -0.837904" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_5.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.023951582 0.294969208 -0.837904" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_5.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_link_6">
+  <inertial>
+    <origin xyz="0.00020081269241522398 -2.7657632870325966e-05 -0.038375362966905135" rpy="0 0 0"/>
+    <mass value="1.3949015087012642"/>
+    <inertia ixx="0.000947" iyy="0.001061" izz="0.00096" ixy="3e-06" iyz="-1e-06" ixz="1.6e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.02447 0.25247 -0.731926" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_6.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.02447 0.25247 -0.731926" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_6.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_link_7">
+  <inertial>
+    <origin xyz="-0.02916532972319782 0.0006072962087184108 -0.069880148026774" rpy="0 0 0"/>
+    <mass value="1.335483087995546"/>
+    <inertia ixx="0.001299" iyy="0.001327" izz="0.000926" ixy="-1e-06" iyz="6e-06" ixz="-8e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.003345 0.253148 -0.685373" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_7.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.003345 0.253148 -0.685373" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_7.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_link_8">
+  <inertial>
+    <origin xyz="0.020328527249535044 0.015462554183521715 -0.061011437424959736" rpy="0 0 0"/>
+    <mass value="2.0458736308516916"/>
+    <inertia ixx="0.002121" iyy="0.004753" izz="0.004057" ixy="-6.9e-05" iyz="0.00041" ixz="0.000477"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.026596 0.277207 -0.606069" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_8.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.026596 0.277207 -0.606069" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_link_8.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+
+<!--LEFT_ARM -->
+
+<link name="left_link_1">
+  <inertial>
+    <origin xyz="-0.001116777033312092 0.03010533652472197 -0.00011397332653428904" rpy="0 0 0"/>
+    <mass value="3.6138945173113015"/>
+    <inertia ixx="0.003729" iyy="0.004634" izz="0.00328" ixy="0.000132" iyz="1.3e-05" ixz="5e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.021703 -0.127519 -1.057919" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.021703 -0.127519 -1.057919" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_link_2">
+  <inertial>
+    <origin xyz="-0.0008608518021782502 0.05637371466950711 1.1673499973774426e-05" rpy="0 0 0"/>
+    <mass value="3.272830401822163"/>
+    <inertia ixx="0.004003" iyy="0.002553" izz="0.003063" ixy="-3.1e-05" iyz="0.0" ixz="-1.2e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.023328 -0.189219 -1.057919" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.023328 -0.189219 -1.057919" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_link_3">
+  <inertial>
+    <origin xyz="-0.02505660926990346 0.00032762722624662954 -0.019771646512682706" rpy="0 0 0"/>
+    <mass value="1.1242207323338815"/>
+    <inertia ixx="0.002022" iyy="0.002806" izz="0.002223" ixy="-9e-06" iyz="9e-06" ixz="2.6e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.006769 -0.249219 -1.057524" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.006769 -0.249219 -1.057524" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_link_4">
+  <inertial>
+    <origin xyz="-0.0019244166105944378 0.0025794559775161874 -0.08943292468351893" rpy="0 0 0"/>
+    <mass value="3.567386446147389"/>
+    <inertia ixx="0.014997" iyy="0.014708" izz="0.00335" ixy="-1e-05" iyz="0.000343" ixz="-0.000157"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.024543 -0.250718 -0.991697" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_4.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.024543 -0.250718 -0.991697" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_4.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_link_5">
+  <inertial>
+    <origin xyz="-0.004856 -0.032146 -0.073767" rpy="0 0 0"/>
+    <mass value="1.51156039988588"/>
+    <inertia ixx="0.001675" iyy="0.001509" izz="0.001344" ixy="-1.1e-05" iyz="2.9e-05" ixz="-1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.023462 -0.288575 -0.838769" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_5.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.023462 -0.288575 -0.838769" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_5.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_link_6">
+  <inertial>
+    <origin xyz="-0.00030227915777798764 0.0009059562307997537 -0.03836392631140062" rpy="0 0 0"/>
+    <mass value="1.3949013269460606"/>
+    <inertia ixx="0.000947" iyy="0.001061" izz="0.00096" ixy="0.0" iyz="3e-06" ixz="1.6e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.029031 -0.25756 -0.732078" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_6.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.029031 -0.25756 -0.732078" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_6.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_link_7">
+  <inertial>
+    <origin xyz="-0.030083930120018715 0.001891724542191886 -0.06946685111919637" rpy="0 0 0"/>
+    <mass value="1.3354816462759214"/>
+    <inertia ixx="0.001298" iyy="0.001327" izz="0.000926" ixy="2e-06" iyz="4e-06" ixz="-1.4e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.001822 -0.258463 -0.685173" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_7.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.001822 -0.258463 -0.685173" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_7.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_link_8">
+  <inertial>
+    <origin xyz="0.01904143283766683 -0.014664964958314708 -0.06162025944635441" rpy="0 0 0"/>
+    <mass value="2.0458727059208077"/>
+    <inertia ixx="0.00214" iyy="0.004765" izz="0.004025" ixy="0.000133" iyz="-0.00041" ixz="0.000492"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.032046 -0.285244 -0.606854" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_8.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.032046 -0.285244 -0.606854" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_link_8.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+
+<!--GRIPPER -->
+
+<link name="left_gripper_mount">
+  <inertial>
+    <origin xyz="-0.0002670890600449047 0.0004363620672285795 -0.011186648987791481" rpy="0 0 0"/>
+    <mass value="0.11525543413048779"/>
+    <inertia ixx="0.000235" iyy="1.6e-05" izz="0.000239" ixy="-2e-06" iyz="-9e-06" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.034822 -0.268384 -0.511104" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_gripper_mount.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.034822 -0.268384 -0.511104" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_gripper_mount.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_gripper_mount">
+  <inertial>
+    <origin xyz="-0.00012601346922447298 -0.00017507247425130323 -0.011196025217670602" rpy="0 0 0"/>
+    <mass value="0.11525543413048511"/>
+    <inertia ixx="0.000235" iyy="1.6e-05" izz="0.000239" ixy="-5e-06" iyz="4e-06" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.027534 0.258107 -0.510704" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_gripper_mount.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.027534 0.258107 -0.510704" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_gripper_mount.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_left_finger_">
+  <inertial>
+    <origin xyz="-0.002993344017071846 -2.2378374428330146 -0.45358274203951465" rpy="0 0 0"/>
+    <mass value="0.24566840716954397"/>
+    <inertia ixx="0.000131" iyy="0.000163" izz="6.2e-05" ixy="0.0" iyz="-2.2e-05" ixz="1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.033502 -2.568944 -0.924941" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_left_finger_.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.033502 -2.568944 -0.924941" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_left_finger_.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_right_finger">
+  <inertial>
+    <origin xyz="-0.010227471199413501 -2.360839343582375 -0.4581650434991707" rpy="0 0 0"/>
+    <mass value="0.24566846910904105"/>
+    <inertia ixx="0.00013" iyy="0.000161" izz="6.3e-05" ixy="0.0" iyz="2.6e-05" ixz="2e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.02731 -2.568856 -0.92464" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_right_finger.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.02731 -2.568856 -0.92464" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/left_right_finger.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_right_finger">
+  <inertial>
+    <origin xyz="0.056931132939397444 1.7339183950828057 0.5912337182217144" rpy="0 0 0"/>
+    <mass value="0.24566846910904105"/>
+    <inertia ixx="0.00013" iyy="0.000164" izz="6.1e-05" ixy="0.0" iyz="2e-05" ixz="3e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.087515 2.054711 0.121815" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_right_finger.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.087515 2.054711 0.121815" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_right_finger.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_left_finger">
+  <inertial>
+    <origin xyz="0.06710423102411368 1.8585131050016648 0.5891716812186467" rpy="0 0 0"/>
+    <mass value="0.24566448464638171"/>
+    <inertia ixx="0.000131" iyy="0.000165" izz="6.2e-05" ixy="1e-06" iyz="-2e-05" ixz="-5e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.093715 2.054712 0.121813" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_left_finger.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.093715 2.054712 0.121813" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://daksha_description_full_body/meshes/right_left_finger.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+
+<!--TCP (placeholder, adjust origin in tcp_joint once fingertip offset is measured) -->
+
+<link name="right_tcp"/>
+
+<link name="left_tcp"/>
+
+</robot>

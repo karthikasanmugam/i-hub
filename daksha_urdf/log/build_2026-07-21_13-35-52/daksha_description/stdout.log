@@ -1,0 +1,52 @@
+running develop
+Removing /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages/daksha-description.egg-link (link to .)
+running egg_info
+writing ../build/daksha_description/daksha_description.egg-info/PKG-INFO
+writing dependency_links to ../build/daksha_description/daksha_description.egg-info/dependency_links.txt
+writing entry points to ../build/daksha_description/daksha_description.egg-info/entry_points.txt
+writing requirements to ../build/daksha_description/daksha_description.egg-info/requires.txt
+writing top-level names to ../build/daksha_description/daksha_description.egg-info/top_level.txt
+reading manifest file '../build/daksha_description/daksha_description.egg-info/SOURCES.txt'
+writing manifest file '../build/daksha_description/daksha_description.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages/daksha_description
+copying /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/build/lib/daksha_description/__init__.py -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages/daksha_description
+byte-compiling /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages/daksha_description/__init__.py to __init__.cpython-310.pyc
+running install_data
+copying resource/daksha_description -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/ament_index/resource_index/packages
+copying package.xml -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description
+copying launch/launch_robot.launch.py -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/launch
+copying launch/display.launch.py -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/launch
+copying urdf/robot.urdf -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/urdf
+copying meshes/base_link.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_gripper_mount_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_link_3_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_gripper_mount_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_right_finger_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_link_1_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_link_4_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_link_4_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_right_finger_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_link_1_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_link_7_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_link_2_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_link_3_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_left_finger__1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_link_5_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/wheel_base_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_link_6_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_link_8_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_link_2_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_link_8_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/left_link_7_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_link_6_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_left_finger_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying meshes/right_link_5_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+copying config/display.rviz -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/config
+running install_egg_info
+Copying ../build/daksha_description/daksha_description.egg-info to /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages/daksha_description-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/install.log'

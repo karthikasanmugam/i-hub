@@ -1,0 +1,42 @@
+running develop
+running egg_info
+writing daksha_description.egg-info/PKG-INFO
+writing dependency_links to daksha_description.egg-info/dependency_links.txt
+writing entry points to daksha_description.egg-info/entry_points.txt
+writing requirements to daksha_description.egg-info/requires.txt
+writing top-level names to daksha_description.egg-info/top_level.txt
+reading manifest file 'daksha_description.egg-info/SOURCES.txt'
+writing manifest file 'daksha_description.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/lib/python3.10/site-packages/daksha-description.egg-link (link to .)
+
+Installed /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description
+running symlink_data
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/resource/daksha_description -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/ament_index/resource_index/packages
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/package.xml -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/launch/display.launch.py -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/launch
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/urdf/robot.urdf -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/urdf
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/base_link.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_gripper_mount_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_link_3_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_gripper_mount_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_right_finger_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_link_1_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_link_4_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_link_4_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_right_finger_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_link_1_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_link_7_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_link_2_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_link_3_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_left_finger__1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_link_5_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/wheel_base_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_link_6_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_link_8_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_link_2_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_link_8_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/left_link_7_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_link_6_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_left_finger_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes
+symbolically linking /home/karthika/Desktop/ihub/daksha_urdf/build/daksha_description/meshes/right_link_5_1.stl -> /home/karthika/Desktop/ihub/daksha_urdf/install/daksha_description/share/daksha_description/meshes

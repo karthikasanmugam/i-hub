@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iHub Robotics | GR00T Command Center</title>
+    <!-- Premium Google Fonts: Outfit for Display, Inter for UI, JetBrains Mono for Technical details -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="ambient-glow"></div>
+    <div class="grid-overlay"></div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <div class="logo-wrapper">
+                <div class="logo-icon"><i class="fa-solid fa-robot"></i></div>
+                <div class="logo-text">
+                    <h1>iHub<span>Robotics</span></h1>
+                    <span class="badge">GR00T ENGINE</span>
+                </div>
+            </div>
+            <div class="system-clock" id="sys-clock">--:--:--</div>
+        </header>
+
+        <section class="control-panel">
+            <div class="panel-header">
+                <h2><i class="fa-solid fa-terminal"></i> Task Instruction Protocol</h2>
+                <div class="status-badge" id="top-status">
+                    <span class="pulse-dot idle"></span>
+                    <span id="top-status-text">SYSTEM STANDBY</span>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <div class="input-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <input type="text" id="prompt-input" placeholder="Initialize command sequence... (e.g., 'Pick up the blue box')" autocomplete="off">
+            </div>
+
+            <div class="action-buttons">
+                <button id="start-btn" class="btn btn-primary">
+                    <span class="btn-glow"></span>
+                    <i class="fa-solid fa-play"></i> EXECUTE POLICY
+                </button>
+                <button id="stop-btn" class="btn btn-danger">
+                    <i class="fa-solid fa-stop"></i> EMERGENCY HALT
+                </button>
+            </div>
+        </section>
+
+        <section class="telemetry-panel">
+            <div class="panel-header">
+                <h2><i class="fa-solid fa-satellite-dish"></i> Telemetry & Status</h2>
+            </div>
+            <div class="terminal-box">
+                <div class="terminal-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="terminal-content" id="log-console">
+                    <div class="log-entry info">[SYSTEM] iHub Robotics GR00T Interface Initialized.</div>
+                    <div class="log-entry info">[SYSTEM] Awaiting user instructions...</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

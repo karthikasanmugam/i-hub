@@ -1,0 +1,222 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<joint name="world_joint" type="fixed">
+  <parent link="world"/>
+  <child link="base_link"/>
+  <origin xyz="0.0 0.0 0.220" rpy="0 0 0"/>
+</joint>
+
+
+<!--RIGHT_JOINTS-->
+
+<joint name="right_joint_1" type="revolute">
+  <origin xyz="-0.001625 -0.0617 0.0" rpy="0 0 0"/>
+  <parent link="right_link_1"/>
+  <child link="right_link_2"/>
+  <axis xyz="0.0 -1.0 -0.0"/>
+  <limit upper="4.537856" lower="-0.349066" effort="100" velocity="100"/>
+</joint>
+
+<joint name="right_joint_2" type="revolute">
+  <origin xyz="0.0301 -0.06 0.0" rpy="0 0 0"/>
+  <parent link="right_link_2"/>
+  <child link="right_link_3"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="0.174533" lower="-3.141593" effort="100" velocity="100"/>
+</joint>
+
+<joint name="right_joint_3" type="revolute">
+  <origin xyz="-0.0301 0.0 -0.06625" rpy="0 0 0"/>
+  <parent link="right_link_3"/>
+  <child link="right_link_4"/>
+  <axis xyz="0.0 -0.0 1.0"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+
+<joint name="right_joint_4" type="revolute">
+  <origin xyz="0.0 -0.042 -0.157992" rpy="0 0 0"/>
+  <parent link="right_link_4"/>
+  <child link="right_link_5"/>
+  <axis xyz="-0.0 -1.0 -0.0"/>
+  <limit upper="2.094395" lower="0.0" effort="100" velocity="100"/>
+</joint>
+
+<joint name="right_joint_5" type="revolute">
+  <origin xyz="0.0 0.042 -0.105826" rpy="0 0 -1.5"/>
+  <parent link="right_link_5"/>
+  <child link="right_link_6"/>
+  <axis xyz="0.010772 -0.0 0.999942"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+<joint name="right_joint_6" type="revolute">
+  <origin xyz="0.027815 -0.000678 -0.046553" rpy="0 0 0"/>
+  <parent link="right_link_6"/>
+  <child link="right_link_7"/>
+  <axis xyz="0.999655 -0.023953 -0.010768"/>
+  <limit upper="0.785398" lower="-0.785398" effort="100" velocity="100"/>
+</joint>
+
+<joint name="right_joint_7" type="revolute">
+  <origin xyz="-0.029941 -0.024059 -0.079304" rpy="0 0 0"/>
+  <parent link="right_link_7"/>
+  <child link="right_link_8"/>
+  <axis xyz="-0.02378 -0.999591 0.015902"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+
+
+<!--LEFT_JOINT-->
+
+
+<joint name="left_joint_1" type="revolute">
+  <origin xyz="-0.001625 0.0617 0.0" rpy="0 0 0"/>
+  <parent link="left_link_1"/>
+  <child link="left_link_2"/>
+  <axis xyz="-0.0 1.0 -0.0"/>
+  <limit upper="0.349066" lower="-4.537856" effort="100" velocity="100"/>
+</joint>
+
+<joint name="left_joint2" type="revolute">
+  <origin xyz="0.030097 0.06 -0.000395" rpy="0 0 0"/>
+  <parent link="left_link_2"/>
+  <child link="left_link_3"/>
+  <axis xyz="-0.999914 0.0 0.01314"/>
+  <limit upper="0.174533" lower="-3.141593" effort="100" velocity="100"/>
+</joint>
+
+<joint name="left_joint_3" type="revolute">
+  <origin xyz="-0.031312 0.001499 -0.065827" rpy="0 0 0"/>
+  <parent link="left_link_3"/>
+  <child link="left_link_4"/>
+  <axis xyz="-0.013136 0.022618 -0.999658"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+
+<joint name="left_joint_4" type="revolute">
+  <origin xyz="0.001081 0.037857 -0.152928" rpy="0 0 0"/>
+  <parent link="left_link_4"/>
+  <child link="left_link_5"/>
+  <axis xyz="-0.0 1.0 -0.0"/>
+  <limit upper="0.0" lower="-2.094395" effort="100" velocity="100"/>
+</joint>
+
+<joint name="left_joint_5" type="revolute">
+  <origin xyz="-0.005569 -0.031015 -0.106691" rpy="0 0 1.5"/>
+  <parent link="left_link_5"/>
+  <child link="left_link_6"/>
+  <axis xyz="0.010772 0.0 0.999942"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+<joint name="left_joint_6" type="revolute">
+  <origin xyz="0.027209 0.000903 -0.046905" rpy="0 0 0"/>
+  <parent link="left_link_6"/>
+  <child link="left_link_7"/>
+  <axis xyz="-0.999692 0.006268 0.024032"/>
+  <limit upper="0.785398" lower="-0.785398" effort="100" velocity="100"/>
+</joint>
+
+<joint name="left_joint_7" type="revolute">
+  <origin xyz="-0.030224 0.026781 -0.078319" rpy="0 0 0"/>
+  <parent link="left_link_7"/>
+  <child link="left_link_8"/>
+  <axis xyz="0.007199 0.999219 0.038845"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+
+<!--GRIPPER_JOINT-->
+
+
+<joint name="left_gripper_base_joint" type="fixed">
+  <origin xyz="-0.002776 -0.01686 -0.09575" rpy="0 0 0"/>
+  <parent link="left_link_8"/>
+  <child link="left_gripper_mount"/>
+</joint>
+
+<joint name="right_gripper_base_joint" type="fixed">
+  <origin xyz="-0.000938 0.0191 -0.095365" rpy="0 0 0"/>
+  <parent link="right_link_8"/>
+  <child link="right_gripper_mount"/>
+</joint>
+
+
+<!--GRIPPER_FINGER_JOINT-->
+
+
+<joint name="left_gripper_left_joint" type="prismatic">
+  <origin xyz="0.00132 2.30056 0.413837" rpy="0 0 0"/>
+  <parent link="left_gripper_mount"/>
+  <child link="left_left_finger_"/>
+  <axis xyz="0.008498 0.99921 0.038813"/>
+  <limit upper="0.0" lower="-0.044" effort="100" velocity="100"/>
+</joint>
+
+<joint name="left_gripper_right_joint" type="prismatic">
+  <origin xyz="0.007512 2.300472 0.413536" rpy="0 0 0"/>
+  <parent link="left_gripper_mount"/>
+  <child link="left_right_finger"/>
+  <axis xyz="-0.008498 -0.99921 -0.038813"/>
+  <limit upper="0.0" lower="-0.044" effort="100" velocity="100"/>
+  <mimic joint="left_gripper_left_joint" multiplier="1.0" offset="0.0"/>
+</joint>
+
+<joint name="right_gripper_right_joint" type="prismatic">
+  <origin xyz="-0.059981 -1.796604 -0.632519" rpy="0 0 0"/>
+  <parent link="right_gripper_mount"/>
+  <child link="right_right_finger"/>
+  <axis xyz="0.022481 0.999621 -0.015888"/>
+  <limit upper="0.044" lower="0.0" effort="100" velocity="100"/>
+</joint>
+
+<joint name="right_gripper_left_joint" type="prismatic">
+  <origin xyz="-0.066181 -1.796605 -0.632517" rpy="0 0 0"/>
+  <parent link="right_gripper_mount"/>
+  <child link="right_left_finger"/>
+  <axis xyz="-0.022481 -0.999621 0.015888"/>
+  <limit upper="0.044" lower="0.0" effort="100" velocity="100"/>
+  <mimic joint="right_gripper_right_joint" multiplier="1.0" offset="0.0"/>
+</joint>
+
+
+
+<joint name="Right_arm_base_joint" type="fixed">
+  <origin xyz="-0.021703 -0.13065 1.057919" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="right_link_1"/>
+</joint>
+
+<joint name="left_arm_base_joint" type="fixed">
+  <origin xyz="-0.021703 0.127519 1.057919" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="left_link_1"/>
+</joint>
+
+
+<joint name="wheel_base_joint" type="fixed">
+  <origin xyz="0.131791 -0.124714 0.002244" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="wheel_base"/>
+</joint>
+
+
+<!--TCP_JOINT (placeholder origin, tune xyz/rpy once fingertip offset is measured) -->
+
+<joint name="right_tcp_joint" type="fixed">
+  <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  <parent link="right_gripper_mount"/>
+  <child link="right_tcp"/>
+</joint>
+
+<joint name="left_tcp_joint" type="fixed">
+  <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  <parent link="left_gripper_mount"/>
+  <child link="left_tcp"/>
+</joint>
+
+</robot>

@@ -1,0 +1,73 @@
+{
+  "timestamp": 1784545995.4969645,
+  "topics": {
+    "/LeftArmSystem/motor_status": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/LeftArmSystem_ordered_joint_states": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/RightArmSystem/motor_status": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/RightArmSystem_ordered_joint_states": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/gravity_torque": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/gravity_torque_temp": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/jnt_cmt_to_ctrl": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/joint_cmd": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/joint_states": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/left_arm_mit_controller/joint_trajectory": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/left_gripper_mit_controller/joint_trajectory": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/right_arm_mit_controller/joint_trajectory": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/right_gripper_mit_controller/joint_trajectory": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/zed/zed_node/right/color/rect/image": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/zed/zed_node/left/color/rect/image": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/right/camera/color/image_raw": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    },
+    "/left/camera/color/image_raw": {
+      "hz_fps": 0.0,
+      "status": "No data received yet"
+    }
+  }
+}
